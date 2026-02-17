@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - RoverGo+</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #00d4ff;
+            --secondary-color: #00ff88;
+            --dark-bg: #0a0e27;
+            --darker-bg: #05070f;
+            --card-bg: #1a1f3a;
+            --text-light: #e0e0e0;
+            --text-muted: #a0a0a0;
+            --accent-blue: #0056ff;
+            --border-color: #2a2f4a;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, var(--darker-bg) 0%, var(--dark-bg) 100%);
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: rgba(10, 14, 39, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(0, 212, 255, 0.1);
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            height: 50px;
+        }
+
+        .logo img {
+            height: 100%;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Header */
+        .policy-header {
+            padding: 4rem 2rem;
+            text-align: center;
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(0, 255, 136, 0.05));
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .policy-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .policy-header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 1rem;
+        }
+
+        /* Main Content */
+        .policy-content {
+            padding: 4rem 2rem;
+        }
+
+        .policy-section {
+            margin-bottom: 4rem;
+        }
+
+        .policy-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .policy-section h3 {
+            font-size: 1.3rem;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--secondary-color);
+        }
+
+        .policy-section p {
+            margin-bottom: 1rem;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        .policy-section ul {
+            margin-left: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .policy-section li {
+            margin-bottom: 0.8rem;
+            color: var(--text-light);
+        }
+
+        .policy-section li strong {
+            color: var(--primary-color);
+        }
+
+        /* Info Box */
+        .info-box {
+            background: var(--card-bg);
+            border-left: 4px solid var(--primary-color);
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        .info-box p {
+            margin: 0;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            margin-top: 2rem;
+            text-align: center;
+        }
+
+        .contact-section h3 {
+            margin-top: 0;
+        }
+
+        .contact-email {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.8rem 1.5rem;
+            background: linear-gradient(135deg, var(--accent-blue), var(--primary-color));
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .contact-email:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 212, 255, 0.3);
+        }
+
+        /* Table */
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+
+        .info-table th {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            padding: 1rem;
+            text-align: left;
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .info-table td {
+            border: 1px solid var(--border-color);
+            padding: 1rem;
+            background: rgba(26, 31, 58, 0.5);
+        }
+
+        /* Table alternating rows */
+        .info-table tr:nth-child(even) td {
+            background: rgba(26, 31, 58, 0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--darker-bg);
+            border-top: 1px solid var(--border-color);
+            padding: 3rem 2rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .footer-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .footer-copyright {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1rem;
+            }
+
+            nav a {
+                font-size: 0.9rem;
+            }
+
+            .policy-header h1 {
+                font-size: 1.8rem;
+            }
+
+            .policy-header p {
+                font-size: 1rem;
+            }
+
+            .policy-content {
+                padding: 2rem 1rem;
+            }
+
+            .policy-section h2 {
+                font-size: 1.4rem;
+            }
+
+            .policy-section h3 {
+                font-size: 1.1rem;
+            }
+
+            .info-table th,
+            .info-table td {
+                padding: 0.75rem;
+                font-size: 0.9rem;
+            }
+
+            .footer-links {
+                gap: 1rem;
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 480px) {
+            nav {
+                padding: 1rem;
+            }
+
+            .policy-header {
+                padding: 2rem 1rem;
+            }
+
+            .policy-header h1 {
+                font-size: 1.5rem;
+            }
+
+            .logo {
+                height: 40px;
+            }
+
+            .policy-section {
+                margin-bottom: 2rem;
+            }
+
+            .policy-section h2 {
+                font-size: 1.2rem;
+            }
+        }
+
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="RoverGo+ Logo">
+            </a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="index.html#download">Download</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="policy-header">
+        <div class="container">
+            <h1>Privacy Policy</h1>
+            <p>Your privacy is important to us at RoverGo+</p>
+            <div class="last-updated">Last updated: February 17, 2026</div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="policy-content">
+        <div class="container">
+            <!-- Introduction Section -->
+            <section class="policy-section">
+                <h2>1. Introduction</h2>
+                <p>Welcome to RoverGo+, a modern ride-hailing mobile application designed to provide safe, convenient, and affordable transportation solutions. We are committed to protecting your privacy and ensuring you have a positive experience on our platform.</p>
+                <p>This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application and services. Please read this privacy policy carefully. If you do not agree with our policies and practices, please do not use our services.</p>
+                <div class="info-box">
+                    <p><strong>Note:</strong> We respect your privacy and comply with all applicable data protection regulations including international privacy standards.</p>
+                </div>
+            </section>
+
+            <!-- Information We Collect Section -->
+            <section class="policy-section">
+                <h2>2. Information We Collect</h2>
+                <p>We collect various types of information in connection with the services we provide, including:</p>
+                
+                <h3>Personal Information</h3>
+                <ul>
+                    <li><strong>Name:</strong> Your full name to identify you in our system and for ride-related communications.</li>
+                    <li><strong>Phone Number:</strong> Your phone number for ride requests, driver communication, and account verification.</li>
+                    <li><strong>Email Address:</strong> Your email for account notifications, receipt delivery, and support communications.</li>
+                </ul>
+
+                <h3>Location Data</h3>
+                <ul>
+                    <li><strong>Real-time Location:</strong> Your GPS location during active rides for matching and navigation purposes.</li>
+                    <li><strong>Ride History:</strong> Previous pickup and drop-off locations for your convenience and service improvement.</li>
+                </ul>
+
+                <h3>Device Information</h3>
+                <ul>
+                    <li><strong>Device Type:</strong> The type of smartphone or device you use to access our app.</li>
+                    <li><strong>Operating System:</strong> The version of iOS, Android, or other operating systems.</li>
+                    <li><strong>Device Identifiers:</strong> Unique device identifiers for app functionality and analytics.</li>
+                    <li><strong>App Usage Data:</strong> Information about how you interact with our application.</li>
+                </ul>
+
+                <h3>Ride History</h3>
+                <ul>
+                    <li><strong>Ride Details:</strong> Records of your pickups, drop-offs, dates, times, and estimated fares.</li>
+                    <li><strong>Ride Ratings:</strong> Your ratings and reviews of drivers and our service.</li>
+                    <li><strong>Payment Information:</strong> Transaction history and payment methods (processed securely by third parties).</li>
+                </ul>
+            </section>
+
+            <!-- How We Use Information Section -->
+            <section class="policy-section">
+                <h2>3. How We Use Information</h2>
+                <p>We use the information we collect for various purposes to enhance your experience and improve our services:</p>
+
+                <ul>
+                    <li><strong>To Provide Ride Services:</strong> We use your personal information and location data to match you with drivers, process your ride requests, and facilitate transportation services.</li>
+                    <li><strong>To Improve App Performance:</strong> We analyze usage patterns and device information to optimize app features, user interface, and overall functionality.</li>
+                    <li><strong>To Ensure Safety and Security:</strong> We process your information to verify identities, prevent fraud, monitor unusual activities, and maintain a safe platform for all users.</li>
+                    <li><strong>To Communicate with Users:</strong> We send ride confirmations, driver details, support responses, and service updates through email, SMS, or in-app notifications.</li>
+                    <li><strong>To Process Payments:</strong> Your payment information is used to charge fares and process refunds securely.</li>
+                    <li><strong>To Provide Customer Support:</strong> We use your information to respond to inquiries and resolve issues efficiently.</li>
+                </ul>
+
+                <div class="info-box">
+                    <p><strong>Important:</strong> We use your data only for the stated purposes and never sell it to third parties for marketing purposes.</p>
+                </div>
+            </section>
+
+            <!-- Location Data Usage Section -->
+            <section class="policy-section">
+                <h2>4. Location Data Usage</h2>
+                <p>Location data is crucial to RoverGo+ services. Here's how we handle it:</p>
+
+                <h3>Collection and Use</h3>
+                <p>We collect your location data in real-time when:</p>
+                <ul>
+                    <li>You request a ride to match you with nearby drivers.</li>
+                    <li>You are in an active ride for tracking and navigation.</li>
+                    <li>You enable location services in your app settings.</li>
+                </ul>
+
+                <h3>Privacy Protections</h3>
+                <ul>
+                    <li>Location data is only used for ride matching and route optimization.</li>
+                    <li>Your location is not shared with other users except your assigned driver during an active ride.</li>
+                    <li>Historical location data is retained only as long as necessary for ride history records.</li>
+                    <li>You can disable location tracking by turning off location permissions in your device settings.</li>
+                </ul>
+            </section>
+
+            <!-- Data Sharing Section -->
+            <section class="policy-section">
+                <h2>5. Data Sharing</h2>
+                <p>We are committed to protecting your personal information and do not engage in selling your data.</p>
+
+                <h3>We Do NOT Sell Your Data</h3>
+                <p>RoverGo+ strictly prohibits selling, trading, or renting your personal information to third parties for marketing purposes. Your data remains confidential and protected.</p>
+
+                <h3>Limited Sharing</h3>
+                <p>We only share your information when necessary to provide services:</p>
+                <ul>
+                    <li><strong>With Drivers:</strong> Your name, phone number, and location are shared with your assigned driver to facilitate your ride.</li>
+                    <li><strong>With Service Providers:</strong> We share necessary information with payment processors, mapping services, and customer support partners.</li>
+                    <li><strong>For Safety:</strong> We may disclose information if required by law enforcement or to prevent fraud and illegal activities.</li>
+                </ul>
+
+                <table class="info-table">
+                    <thead>
+                        <tr>
+                            <th>Third Party</th>
+                            <th>Purpose</th>
+                            <th>Data Shared</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Drivers</td>
+                            <td>Service Delivery</td>
+                            <td>Name, Phone, Location, Ride Details</td>
+                        </tr>
+                        <tr>
+                            <td>Payment Providers</td>
+                            <td>Payment Processing</td>
+                            <td>Payment Information (PCI-DSS Compliant)</td>
+                        </tr>
+                        <tr>
+                            <td>Mapping Services</td>
+                            <td>Navigation</td>
+                            <td>Location Data, Routing Info</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Data Security Section -->
+            <section class="policy-section">
+                <h2>6. Data Security</h2>
+                <p>We implement industry-standard security measures to protect your personal information from unauthorized access, disclosure, and misuse.</p>
+
+                <h3>Security Measures</h3>
+                <ul>
+                    <li><strong>Encryption:</strong> All data transmitted between your device and our servers is encrypted using SSL/TLS protocols.</li>
+                    <li><strong>Secure Authentication:</strong> We use two-factor authentication and secure password protocols.</li>
+                    <li><strong>Data Centers:</strong> Your information is stored in secure, monitored data centers with restricted access.</li>
+                    <li><strong>Regular Audits:</strong> We conduct regular security audits and penetration testing to identify vulnerabilities.</li>
+                    <li><strong>Staff Training:</strong> Our employees receive regular data protection and security training.</li>
+                    <li><strong>Compliance:</strong> We comply with GDPR, CCPA, and other international data protection standards.</li>
+                </ul>
+
+                <div class="info-box">
+                    <p><strong>Security Note:</strong> While we implement robust security measures, no system is 100% secure. If you suspect a security breach, please contact us immediately.</p>
+                </div>
+            </section>
+
+            <!-- User Rights Section -->
+            <section class="policy-section">
+                <h2>7. User Rights</h2>
+                <p>You have rights regarding your personal information. RoverGo+ respects your privacy choices:</p>
+
+                <h3>Your Rights</h3>
+                <ul>
+                    <li><strong>Access Your Data:</strong> You can request to see all personal information we hold about you.</li>
+                    <li><strong>Update Your Information:</strong> You can modify your name, email, phone number, and payment details anytime in your account settings.</li>
+                    <li><strong>Delete Your Account:</strong> You can request complete deletion of your account and associated data.</li>
+                    <li><strong>Download Your Data:</strong> You can request a copy of your data in a standard format.</li>
+                    <li><strong>Opt-Out of Communications:</strong> You can unsubscribe from promotional emails and marketing messages.</li>
+                    <li><strong>Data Portability:</strong> You can request your data be transferred to another service provider.</li>
+                </ul>
+
+                <p>To exercise any of these rights, please contact our support team at <strong>support@rovergo.app</strong>. We will respond to your request within 30 days.</p>
+            </section>
+
+            <!-- Third-party Services Section -->
+            <section class="policy-section">
+                <h2>8. Third-Party Services</h2>
+                <p>RoverGo+ uses several third-party services to deliver our platform. These services may collect and process data subject to their own privacy policies:</p>
+
+                <h3>Integrated Services</h3>
+                <ul>
+                    <li><strong>Firebase (Google):</strong> Cloud infrastructure for app hosting, authentication, and real-time database services. <a href="https://policies.google.com/privacy" style="color: var(--primary-color);">Privacy Policy</a></li>
+                    <li><strong>Google Maps:</strong> Maps, directions, and location services for ride matching and navigation. <a href="https://policies.google.com/privacy" style="color: var(--primary-color);">Privacy Policy</a></li>
+                    <li><strong>Payment Providers:</strong> Third-party payment gateways for secure transactions. Payment data is PCI-DSS compliant and never stored on RoverGo+ servers.</li>
+                </ul>
+
+                <div class="info-box">
+                    <p><strong>Note:</strong> We recommend reviewing the privacy policies of third-party services. We are not responsible for their privacy practices.</p>
+                </div>
+            </section>
+
+            <!-- Changes to Privacy Policy Section -->
+            <section class="policy-section">
+                <h2>9. Changes to Privacy Policy</h2>
+                <p>RoverGo+ reserves the right to modify this Privacy Policy at any time to reflect changes in our practices, technology, legal requirements, or other factors.</p>
+
+                <h3>How We'll Notify You</h3>
+                <ul>
+                    <li>We will update the "Last Updated" date at the top of this policy.</li>
+                    <li>For material changes, we will notify users via email or in-app notification.</li>
+                    <li>Your continued use of RoverGo+ after changes constitutes your acceptance of the updated Privacy Policy.</li>
+                </ul>
+
+                <p>Check this page periodically for updates. Your continued use of our services indicates your acceptance of any changes.</p>
+            </section>
+
+            <!-- Contact Information Section -->
+            <section class="policy-section">
+                <h2>10. Contact Information</h2>
+                <p>If you have questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact us:</p>
+
+                <div class="contact-section">
+                    <h3>RoverGo+ Support Team</h3>
+                    <p>We're here to help and respond to all privacy inquiries within 7 business days.</p>
+                    <a href="mailto:support@rovergo.app" class="contact-email">support@rovergo.app</a>
+                    <p style="margin-top: 2rem; color: var(--text-muted); font-size: 0.9rem;">
+                        You can also reach us through the Contact form on our main website for non-urgent inquiries.
+                    </p>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+            <div class="footer-copyright">
+                © 2026 RoverGo+. All rights reserved. | Ride Smarter, Live Better
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

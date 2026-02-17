@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - RoverGo+</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #00d4ff;
+            --secondary-color: #00ff88;
+            --dark-bg: #0a0e27;
+            --darker-bg: #05070f;
+            --card-bg: #1a1f3a;
+            --text-light: #e0e0e0;
+            --text-muted: #a0a0a0;
+            --accent-blue: #0056ff;
+            --border-color: #2a2f4a;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, var(--darker-bg) 0%, var(--dark-bg) 100%);
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: rgba(10, 14, 39, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(0, 212, 255, 0.1);
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            height: 50px;
+        }
+
+        .logo img {
+            height: 100%;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Header */
+        .terms-header {
+            padding: 4rem 2rem;
+            text-align: center;
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(0, 255, 136, 0.05));
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .terms-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .terms-header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 1rem;
+        }
+
+        /* Main Content */
+        .terms-content {
+            padding: 4rem 2rem;
+        }
+
+        .terms-section {
+            margin-bottom: 4rem;
+        }
+
+        .terms-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .terms-section h3 {
+            font-size: 1.3rem;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--secondary-color);
+        }
+
+        .terms-section p {
+            margin-bottom: 1rem;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        .terms-section ul {
+            margin-left: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .terms-section li {
+            margin-bottom: 0.8rem;
+            color: var(--text-light);
+        }
+
+        .terms-section li strong {
+            color: var(--primary-color);
+        }
+
+        /* Info Box */
+        .info-box {
+            background: var(--card-bg);
+            border-left: 4px solid var(--primary-color);
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        .info-box p {
+            margin: 0;
+        }
+
+        .warning-box {
+            background: var(--card-bg);
+            border-left: 4px solid #ff6b6b;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        .warning-box p {
+            margin: 0;
+            color: #ff9999;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            margin-top: 2rem;
+            text-align: center;
+        }
+
+        .contact-section h3 {
+            margin-top: 0;
+        }
+
+        .contact-email {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.8rem 1.5rem;
+            background: linear-gradient(135deg, var(--accent-blue), var(--primary-color));
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .contact-email:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 212, 255, 0.3);
+        }
+
+        /* Numbered List */
+        .numbered-list {
+            list-style-type: decimal;
+            margin-left: 2rem;
+        }
+
+        .numbered-list li {
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--darker-bg);
+            border-top: 1px solid var(--border-color);
+            padding: 3rem 2rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .footer-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .footer-copyright {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1rem;
+            }
+
+            nav a {
+                font-size: 0.9rem;
+            }
+
+            .terms-header h1 {
+                font-size: 1.8rem;
+            }
+
+            .terms-header p {
+                font-size: 1rem;
+            }
+
+            .terms-content {
+                padding: 2rem 1rem;
+            }
+
+            .terms-section h2 {
+                font-size: 1.4rem;
+            }
+
+            .terms-section h3 {
+                font-size: 1.1rem;
+            }
+
+            .footer-links {
+                gap: 1rem;
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 480px) {
+            nav {
+                padding: 1rem;
+            }
+
+            .terms-header {
+                padding: 2rem 1rem;
+            }
+
+            .terms-header h1 {
+                font-size: 1.5rem;
+            }
+
+            .logo {
+                height: 40px;
+            }
+
+            .terms-section {
+                margin-bottom: 2rem;
+            }
+
+            .terms-section h2 {
+                font-size: 1.2rem;
+            }
+        }
+
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="RoverGo+ Logo">
+            </a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="index.html#download">Download</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="terms-header">
+        <div class="container">
+            <h1>Terms of Service</h1>
+            <p>Please read carefully before using RoverGo+</p>
+            <div class="last-updated">Last updated: February 17, 2026</div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="terms-content">
+        <div class="container">
+            <!-- Acceptance of Terms Section -->
+            <section class="terms-section">
+                <h2>1. Acceptance of Terms</h2>
+                <p>By accessing, downloading, and using the RoverGo+ mobile application and services, you agree to be bound by these Terms of Service. If you do not agree to abide by the above, please do not use this service.</p>
+                <p>These terms constitute the entire and only agreement between you and RoverGo+, and supersede all prior negotiations, representations, or agreements, whether written or oral. RoverGo+ reserves the right to make changes to these terms at any time without notice.</p>
+                <div class="info-box">
+                    <p><strong>By using RoverGo+, you acknowledge that you have read, understood, and agree to be bound by all terms and conditions herein.</strong></p>
+                </div>
+            </section>
+
+            <!-- Description of Service Section -->
+            <section class="terms-section">
+                <h2>2. Description of Service</h2>
+                <p>RoverGo+ is a ride-hailing platform that connects riders (users) with available drivers through a mobile application. Our service operates as a technology platform that facilitates transportation services.</p>
+                <h3>Platform Function</h3>
+                <ul>
+                    <li><strong>Ride Matching:</strong> Our app matches riders seeking transportation with available drivers in their area.</li>
+                    <li><strong>Fare Calculation:</strong> Fares are calculated based on distance, time, demand, and other factors displayed before ride confirmation.</li>
+                    <li><strong>Payment Processing:</strong> We facilitate secure payment for rides through integrated payment methods.</li>
+                    <li><strong>Driver Communication:</strong> The app enables direct communication between riders and drivers during rides.</li>
+                    <li><strong>Rating System:</strong> Both riders and drivers can rate each other for service quality and safety.</li>
+                </ul>
+                <div class="info-box">
+                    <p><strong>Note:</strong> RoverGo+ operates as a technology platform. Drivers are independent contractors or registered transportation partners operating their own vehicles.</p>
+                </div>
+            </section>
+
+            <!-- User Responsibilities Section -->
+            <section class="terms-section">
+                <h2>3. User Responsibilities</h2>
+                <p>As a user of RoverGo+, you agree to accept full responsibility for your conduct and use of the platform.</p>
+                <h3>Information Accuracy</h3>
+                <ul>
+                    <li>You agree to provide accurate, truthful, and current information during registration and account usage.</li>
+                    <li>You are responsible for maintaining the confidentiality of your account credentials.</li>
+                    <li>You must immediately notify RoverGo+ of any unauthorized access to your account.</li>
+                </ul>
+                <h3>Respectful Conduct</h3>
+                <ul>
+                    <li><strong>Behavior Standards:</strong> You agree to treat drivers and other users with respect and courtesy.</li>
+                    <li><strong>Prohibited Conduct:</strong> You will not engage in harassment, discriminatory behavior, violence, or threats.</li>
+                    <li><strong>Vehicle Care:</strong> You agree to treat the driver's vehicle with respect and not cause damage.</li>
+                    <li><strong>Legal Compliance:</strong> You will not use RoverGo+ to engage in illegal activities or violate any laws.</li>
+                    <li><strong>Safety:</strong> You agree to follow all traffic rules and cooperate with drivers for safe transportation.</li>
+                </ul>
+                <h3>Prohibited Activities</h3>
+                <p>You agree NOT to:</p>
+                <ul>
+                    <li>Use the service under a false or fraudulent identity</li>
+                    <li>Attempt to manipulate fares or system functionality</li>
+                    <li>Share your account with others</li>
+                    <li>Engage in any form of harassment, abuse, or threats</li>
+                    <li>Transport prohibited or illegal items</li>
+                    <li>Use the service while under the influence of drugs or alcohol to a degree impairing judgment</li>
+                </ul>
+            </section>
+
+            <!-- Account Requirements Section -->
+            <section class="terms-section">
+                <h2>4. Account Requirements</h2>
+                <p>To use RoverGo+, you must create an account and maintain its security.</p>
+                <h3>Account Creation</h3>
+                <ul>
+                    <li>You must be at least 18 years old to create an account.</li>
+                    <li>You must provide valid contact information including name, phone number, and email address.</li>
+                    <li>You must verify your identity through phone number or email verification.</li>
+                    <li>You must set a strong, secure password.</li>
+                </ul>
+                <h3>Account Security</h3>
+                <ul>
+                    <li><strong>Password Protection:</strong> You are solely responsible for maintaining the confidentiality of your password.</li>
+                    <li><strong>Unauthorized Access:</strong> You agree to immediately notify RoverGo+ of any unauthorized use of your account.</li>
+                    <li><strong>Liability:</strong> You are liable for all activities conducted through your account, whether authorized or not.</li>
+                    <li><strong>Two-Factor Authentication:</strong> We recommend enabling two-factor authentication for added security.</li>
+                </ul>
+                <div class="warning-box">
+                    <p><strong>Security Warning:</strong> Never share your password or account credentials with anyone. RoverGo+ staff will never ask for your password.</p>
+                </div>
+            </section>
+
+            <!-- Payments Section -->
+            <section class="terms-section">
+                <h2>5. Payments and Fares</h2>
+                <p>By using RoverGo+, you agree to pay all applicable ride fares and fees as displayed in the app.</p>
+                <h3>Fare Structure</h3>
+                <ul>
+                    <li><strong>Base Fare:</strong> Initial amount charged for each ride.</li>
+                    <li><strong>Distance Charge:</strong> Amount per kilometer of the ride.</li>
+                    <li><strong>Time Charge:</strong> Amount charged for waiting time and duration of ride.</li>
+                    <li><strong>Surge Pricing:</strong> Additional charges during peak demand times are displayed before booking.</li>
+                    <li><strong>Tolls and Fees:</strong> You agree to pay all applicable tolls and additional service fees.</li>
+                </ul>
+                <h3>Payment Methods</h3>
+                <ul>
+                    <li>Credit/Debit cards (Visa, Mastercard, etc.)</li>
+                    <li>Digital wallets and payment applications</li>
+                    <li>Cash payments (where available)</li>
+                </ul>
+                <h3>Payment Terms</h3>
+                <ul>
+                    <li>Payment is due immediately after ride completion.</li>
+                    <li>You authorize RoverGo+ to charge your selected payment method.</li>
+                    <li>Failed transactions may result in account suspension.</li>
+                    <li>Refunds will be processed according to RoverGo+ refund policy.</li>
+                </ul>
+                <div class="info-box">
+                    <p><strong>Promo Codes:</strong> RoverGo+ may offer promotional codes with specific terms and conditions. Codes cannot be combined unless explicitly stated and are non-transferable.</p>
+                </div>
+            </section>
+
+            <!-- Cancellation Policy Section -->
+            <section class="terms-section">
+                <h2>6. Cancellation Policy</h2>
+                <p>Users may cancel rides under certain conditions.</p>
+                <h3>Rider Cancellation</h3>
+                <ul>
+                    <li><strong>Free Cancellation:</strong> You can cancel without charge before a driver is assigned (displayed in app).</li>
+                    <li><strong>Driver Assigned:</strong> If you cancel after a driver is assigned, a cancellation fee will apply.</li>
+                    <li><strong>Driver Arrival:</strong> Cancellation fees increase if driver has already arrived at pickup location.</li>
+                    <li><strong>No-Show Fee:</strong> If you don't board after driver arrival, a no-show fee will be charged.</li>
+                </ul>
+                <h3>Cancellation Fees</h3>
+                <ul>
+                    <li>Cancellation fees vary by location and demand conditions.</li>
+                    <li>Current cancellation fees are displayed in the app.</li>
+                    <li>Failed trips with no payment result in account suspension.</li>
+                </ul>
+                <h3>Driver Cancellation</h3>
+                <ul>
+                    <li>Drivers may cancel in rare circumstances (vehicle issues, emergencies).</li>
+                    <li>If a driver cancels, you will be refunded any charges and matched with another driver.</li>
+                    <li>Repeated driver cancellations result in automatic matching with another driver.</li>
+                </ul>
+            </section>
+
+            <!-- Limitation of Liability Section -->
+            <section class="terms-section">
+                <h2>7. Limitation of Liability</h2>
+                <p>To the maximum extent permitted by law, RoverGo+ is not responsible for certain damages or losses.</p>
+                <h3>Service "As Is"</h3>
+                <p>Our service is provided "as is" and "as available" without warranties of any kind. RoverGo+ does not warrant that the service will be uninterrupted, timely, or error-free.</p>
+                <h3>Excluded Damages</h3>
+                <p>RoverGo+ shall not be liable for:</p>
+                <ul>
+                    <li><strong>Indirect Damages:</strong> Lost profits, lost data, loss of opportunity, or loss of goodwill.</li>
+                    <li><strong>Consequential Damages:</strong> Any damages arising from use or inability to use the service.</li>
+                    <li><strong>Punitive Damages:</strong> Any damages beyond direct damages.</li>
+                    <li><strong>Driver Conduct:</strong> Actions or negligence of drivers not employed by RoverGo+.</li>
+                    <li><strong>Third-Party Acts:</strong> Actions of other users or third parties.</li>
+                    <li><strong>Force Majeure:</strong> Natural disasters, war, accidents, or other unforeseeable events.</li>
+                </ul>
+                <h3>Liability Cap</h3>
+                <p>In no event shall RoverGo+'s total liability exceed the fare amount charged for the specific ride in question.</p>
+                <div class="warning-box">
+                    <p><strong>Important:</strong> Users rely on drivers for safe transportation. RoverGo+ is a technology platform, and drivers are independent contractors. Always prioritize your safety.</p>
+                </div>
+            </section>
+
+            <!-- Termination Section -->
+            <section class="terms-section">
+                <h2>8. Termination of Service</h2>
+                <p>RoverGo+ reserves the right to suspend or terminate your account under certain circumstances.</p>
+                <h3>Grounds for Termination</h3>
+                <ul>
+                    <li><strong>Violation of Terms:</strong> Breach of any provision in these Terms of Service.</li>
+                    <li><strong>Unsafe Conduct:</strong> Harassment, threats, violence, or unsafe behavior toward drivers or other users.</li>
+                    <li><strong>Fraudulent Activity:</strong> Fraudulent transactions, false information, or system manipulation.</li>
+                    <li><strong>Payment Failure:</strong> Non-payment of fares or inability to maintain valid payment method.</li>
+                    <li><strong>Legal Violations:</strong> Use of service for illegal activities or purposes.</li>
+                    <li><strong>Repeated Violations:</strong> Multiple violations of community standards or policies.</li>
+                </ul>
+                <h3>Termination Process</h3>
+                <ul>
+                    <li>RoverGo+ may suspend or terminate your account without notice for serious violations.</li>
+                    <li>Minor violations may result in a warning before suspension.</li>
+                    <li>You may request an appeal of termination within 30 days by contacting support.</li>
+                    <li>Upon termination, your account balance will be refunded if applicable.</li>
+                </ul>
+            </section>
+
+            <!-- Changes to Terms Section -->
+            <section class="terms-section">
+                <h2>9. Changes to Terms of Service</h2>
+                <p>RoverGo+ reserves the right to modify these Terms of Service at any time.</p>
+                <h3>Notification of Changes</h3>
+                <ul>
+                    <li>Material changes will be communicated via email or in-app notification.</li>
+                    <li>The "Last Updated" date will be changed to reflect revisions.</li>
+                    <li>Continued use of RoverGo+ after changes constitutes acceptance of new terms.</li>
+                    <li>We recommend periodically reviewing this page for updates.</li>
+                </ul>
+                <div class="info-box">
+                    <p><strong>Note:</strong> If you object to any changes, your only recourse is to stop using RoverGo+ and delete your account.</p>
+                </div>
+            </section>
+
+            <!-- Governing Law Section -->
+            <section class="terms-section">
+                <h2>10. Governing Law and Jurisdiction</h2>
+                <p>These Terms of Service are governed by and construed in accordance with the laws of the jurisdiction where RoverGo+ operates, without regard to its conflicts of law principles.</p>
+                <h3>Legal Framework</h3>
+                <ul>
+                    <li><strong>Applicable Law:</strong> Local and national transportation and technology regulations apply.</li>
+                    <li><strong>Jurisdiction:</strong> You agree to submit to the personal jurisdiction of courts in RoverGo+'s operating region.</li>
+                    <li><strong>Dispute Resolution:</strong> Minor disputes may be resolved through RoverGo+ support team first.</li>
+                    <li><strong>Arbitration:</strong> If disputes cannot be resolved, mandatory arbitration may apply before litigation.</li>
+                </ul>
+                <h3>Regulatory Compliance</h3>
+                <ul>
+                    <li>RoverGo+ complies with all local ride-hailing regulations and licensing requirements.</li>
+                    <li>Users agree to comply with all applicable local transportation laws.</li>
+                    <li>RoverGo+ may modify service in response to legal or regulatory requirements.</li>
+                </ul>
+            </section>
+
+            <!-- Contact Information Section -->
+            <section class="terms-section">
+                <h2>11. Contact Information</h2>
+                <p>If you have any questions about these Terms of Service or need to report violations, please contact us:</p>
+
+                <div class="contact-section">
+                    <h3>RoverGo+ Legal & Support Team</h3>
+                    <p>We're here to address your concerns and answer any questions about our terms.</p>
+                    <a href="mailto:support@rovergo.app" class="contact-email">support@rovergo.app</a>
+                    <p style="margin-top: 2rem; color: var(--text-muted); font-size: 0.9rem;">
+                        Response time: Within 7 business days for all inquiries. For urgent safety concerns, please contact local authorities immediately.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Additional Terms -->
+            <section class="terms-section">
+                <h2>Acknowledgment</h2>
+                <p>By creating an account and using RoverGo+, you acknowledge that:</p>
+                <ul class="numbered-list">
+                    <li>You have read and understood these Terms of Service in their entirety.</li>
+                    <li>You agree to be bound by these terms and all policies referenced herein.</li>
+                    <li>You understand the risks associated with ride-hailing services.</li>
+                    <li>You have provided accurate information during registration.</li>
+                    <li>You will maintain compliance with all applicable laws and regulations.</li>
+                </ul>
+            </section>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+            <div class="footer-copyright">
+                © 2026 RoverGo+. All rights reserved. | Ride Smarter, Live Better
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
